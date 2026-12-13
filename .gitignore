@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build files
+dist/
+build/
+
+# Mac system files
+.DS_Store
+
+# Backup files
+*.bak
+
+# Logs
+*.log
+
+# Deployment files
+.vercel/
+# Local admin utility scripts
+/backend/findAdmin.js
+/backend/updateAdmin.js
+/backend/scripts/

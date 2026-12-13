@@ -1,0 +1,465 @@
+
+/* ===================================
+   SMARTBITE PROFESSIONAL LOGIN PAGE
+=================================== */
+
+body:has(.smart-login) {
+  margin: 0;
+  display: block;
+  background: #fff9f3;
+}
+
+#root:has(.smart-login) {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+.smart-login {
+  --primary: #ea580c;
+  --dark: #211e1b;
+  --muted: #78716c;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100vh;
+  width: 100%;
+  font-family: Inter, Arial, sans-serif;
+  background: #fff9f3;
+  color: var(--dark);
+  line-height: 1.5;
+}
+
+.smart-login * {
+  box-sizing: border-box;
+}
+
+.smart-login h1,
+.smart-login h2,
+.smart-login h3,
+.smart-login p {
+  margin: 0;
+}
+
+.smart-login a {
+  text-decoration: none;
+}
+
+.smart-login button,
+.smart-login input {
+  font: inherit;
+}
+
+/* LEFT BRANDING SECTION */
+
+.sl-brand-section {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 45px 9%;
+  min-height: 100vh;
+
+  background:
+    linear-gradient(
+      120deg,
+      rgba(25, 20, 16, 0.96),
+      rgba(25, 20, 16, 0.78)
+    ),
+    url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1400");
+
+  background-color: #211e1b;
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+.smart-login .sl-brand {
+  color: white;
+  font-size: 32px;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.sl-brand span {
+  color: #fb923c;
+}
+
+.sl-brand-content {
+  max-width: 550px;
+  padding: 45px 0;
+}
+
+.sl-tag {
+  display: inline-block;
+  padding: 9px 15px;
+  border: 1px solid #fb923c55;
+  background: #fb923c15;
+  color: #fdba74;
+  border-radius: 30px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.sl-brand-content h1 {
+  font-size: clamp(35px, 4.5vw, 65px);
+  line-height: 1.15;
+  font-weight: 900;
+  letter-spacing: -2px;
+  margin: 25px 0;
+  color: white;
+}
+
+.sl-brand-content h1 span {
+  color: #fb923c;
+}
+
+.sl-brand-content > p {
+  color: #d6d3d1;
+  font-size: 15px;
+  line-height: 1.8;
+  max-width: 440px;
+}
+
+/* FEATURES */
+
+.sl-features {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.sl-feature {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.sl-feature-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: #fb923c20;
+  border: 1px solid #fb923c30;
+  border-radius: 13px;
+  color: #fb923c;
+  font-size: 23px;
+}
+
+.sl-feature h3 {
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.sl-feature p {
+  color: #a8a29e;
+  font-size: 12px;
+}
+
+.sl-brand-footer {
+  color: #a8a29e;
+  font-size: 12px;
+}
+
+/* RIGHT LOGIN SECTION */
+
+.sl-form-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  position: relative;
+}
+
+.sl-login-card {
+  width: 100%;
+  max-width: 460px;
+  background: white;
+  padding: 40px;
+  border: 1px solid #f0e7df;
+  border-radius: 25px;
+  box-shadow: 0 15px 60px #211e1b0d;
+}
+
+.sl-lock-icon {
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  background: #ffedd5;
+  border-radius: 17px;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.sl-admin-tag {
+  color: #ea580c;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.sl-login-card h2 {
+  font-size: 34px;
+  color: #211e1b;
+  font-weight: 800;
+  letter-spacing: -1px;
+  margin: 8px 0;
+}
+
+.smart-login .sl-subtitle {
+  color: #78716c;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+/* LOGIN FORM */
+
+.sl-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sl-form label {
+  color: #292524;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.sl-input-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 13px;
+  background: #fafaf9;
+  border: 1px solid #e7e5e4;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  transition: 0.2s ease;
+}
+
+.sl-input-group:focus-within {
+  background: white;
+  border-color: #ea580c;
+  box-shadow: 0 0 0 4px #ea580c12;
+}
+
+.sl-input-icon {
+  color: #78716c;
+  font-size: 18px;
+}
+
+.smart-login .sl-input-group input {
+  width: 100%;
+  min-width: 0;
+  padding: 15px 0;
+  background: transparent;
+  color: #211e1b;
+  border: none;
+  outline: none;
+  box-shadow: none;
+  font-size: 14px;
+}
+
+.sl-input-group input::placeholder {
+  color: #a8a29e;
+}
+
+.smart-login .sl-password-toggle {
+  padding: 5px;
+  border: none;
+  background: transparent;
+  color: #ea580c;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* LOGIN BUTTON */
+
+.smart-login .sl-login-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ea580c, #f97316);
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 8px;
+  box-shadow: 0 7px 20px #ea580c30;
+  transition: 0.25s ease;
+}
+
+.smart-login .sl-login-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  background: #c2410c;
+  box-shadow: 0 10px 25px #ea580c40;
+}
+
+.smart-login .sl-login-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* LOADING ANIMATION */
+
+.sl-spinner {
+  width: 18px;
+  height: 18px;
+  border: 2px solid #ffffff55;
+  border-top-color: white;
+  border-radius: 50%;
+  animation: sl-spin 0.8s linear infinite;
+}
+
+@keyframes sl-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ERROR MESSAGE */
+
+.sl-error {
+  padding: 13px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  border-radius: 10px;
+  font-size: 13px;
+  margin-bottom: 20px;
+  overflow-wrap: anywhere;
+}
+
+/* FOOTER AND BACK LINK */
+
+.sl-security {
+  text-align: center;
+  font-size: 12px;
+  color: #78716c;
+  margin-top: 22px;
+}
+
+.sl-divider {
+  height: 1px;
+  background: #eee7e0;
+  margin: 25px 0;
+}
+
+.smart-login .sl-back-link {
+  display: block;
+  text-align: center;
+  color: #ea580c;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.sl-back-link:hover {
+  text-decoration: underline;
+}
+
+.smart-login .sl-bottom-text {
+  color: #a8a29e;
+  font-size: 11px;
+  text-align: center;
+  margin-top: 25px;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+.smart-login button:focus-visible,
+.smart-login a:focus-visible {
+  outline: 3px solid #fb923c;
+  outline-offset: 4px;
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .sl-brand-section {
+    padding: 35px;
+  }
+
+  .sl-form-section {
+    padding: 25px;
+  }
+
+  .sl-login-card {
+    padding: 30px;
+  }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+  .smart-login {
+    grid-template-columns: 1fr;
+  }
+
+  .sl-brand-section {
+    min-height: auto;
+    padding: 25px;
+  }
+
+  .smart-login .sl-brand {
+    font-size: 27px;
+  }
+
+  .sl-brand-content {
+    padding: 25px 0 10px;
+  }
+
+  .sl-brand-content h1 {
+    font-size: 36px;
+    margin: 15px 0;
+  }
+
+  .sl-brand-content > p {
+    font-size: 13px;
+  }
+
+  .sl-tag {
+    font-size: 9px;
+  }
+
+  .sl-features,
+  .sl-brand-footer {
+    display: none;
+  }
+
+  .sl-form-section {
+    padding: 25px 18px;
+  }
+
+  .sl-login-card {
+    padding: 25px;
+    border-radius: 20px;
+  }
+
+  .sl-login-card h2 {
+    font-size: 29px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .smart-login * {
+    transition: none;
+  }
+}
